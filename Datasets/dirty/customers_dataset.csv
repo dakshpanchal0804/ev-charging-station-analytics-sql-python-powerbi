@@ -1,0 +1,178 @@
+customer_id,customer_name,gender,age,city,phone,email
+1,Rahul Chauhan,Male,35,Indore,6958682846,rahul.chauhan18@gmail.com
+2,Pranav Sharma,Male,55,Nagpur,6136505587,pranav.sharma4@gmail.com
+3,Vivek Mehta,Male,50,Ahmedabad,8410529190,vivek.mehta26@gmail.com
+4, Nisha Shah ,Female,55,Jaipur,9476477323,nisha.shah1@gmail.com
+5,Mohit Joshi,Male,35,Gandhinagar,6924765563,mohit.joshi98@gmail.com
+6,Neha Sharma,Female,42,Delhi,7541804686,neha.sharma45@gmail.com
+7,Sneha Chauhan,Female,47,Surat,6536124280,sneha.chauhan49@gmail.com
+8,Pranav Verma,Male,58,Lucknow,8479708607,pranav.verma25@gmail.com
+9,Amit Singh,Male,32,Kochi,6342703921,amit.singh30@gmail.com
+10, Arjun Verma ,Male,47,lucknow,6698594025,arjun.verma48@gmail.com
+11,Anjali Singh,Female,35,Chennai,8616197747,anjali.singh82@gmail.com
+12,Pranav Chauhan,Male,,Gurugram,7985392498,pranav.chauhan49@gmail.com
+13,Diya Mehta,Female,61,Kolkata,9620021413,diya.mehta99@gmail.com
+14,Akash Soni,Male,20,Kolkata,7722989659,akash.soni35@gmail.com
+15,Vivek Trivedi,Male,54,Kolkata,6913224047,vivek.trivedi84@gmail.com
+16,Khushi Trivedi,Female,59,Noida,6613628803,khushi.trivedi34@gmail.com
+17,Akash Chauhan,Male,53,Surat,7128466620,akash.chauhan96@gmail.com
+18,Megha Panchal,Female,41,INDORE,6594130308,megha.panchal66@gmail.com
+19,Pooja Desai,Female,21,Delhi,6656448479,pooja.desai81@gmail.com
+20,Mohit Yadav,male,22,Mumbai,7639042338,mohit.yadav77@gmail.com
+84,Arjun Shah,Male,43,Indore,6633814084,arjun.shah84@gmail.com
+21,Palak Verma,female,53,Ahmedabad,8921794983,palak.verma93@gmail.com
+22,Pranav Desai,Male,35,Kolkata,6479112937,pranav.desai38@gmail.com
+23,Kajal Shah,Female,18,Jaipur,8150000991,kajal.shah98@gmail.com
+24,Ankit Trivedi,Male,24, Kochi ,9614942327,ankit.trivedi82@gmail.com
+25,Harsh Joshi,Male,28,Surat,9344175247,harsh.joshi68@gmail.com
+26, Kunal Joshi ,Male,49, Ahmedabad ,6480468219,kunal.joshi47@gmail.com
+27,Nisha Patel,Female,33,Vadodara,6338258951,nisha.patel11@gmail.com
+28,Pooja Desai,Female,52,Gandhinagar,6551437149,pooja.desai85@gmail.com
+29,Diya Gupta,Female,34,Rajkot,9747071386,diya.gupta78@gmail.com
+30,Anjali Trivedi,Female,52,Hyderabad,9062092518,anjali.trivedi40@gmail.com
+31,Muskan Shah,Female,51,Noida,6519709079,muskan.shah32@gmail.com
+32,Rohit Joshi,Male,19,Vadodara,8379074819,rohit.joshi30@gmail.com
+33, Rahul Sharma ,Male,63,Bengaluru,6983297492,rahul.sharma9@gmail.com
+34,Jay Sharma,Male,50,Indore,7196050747,jay.sharma86@gmail.com
+35,Anjali Rathod,Female,26,Vadodara,8474810179,anjali.rathod61@gmail.com
+36,Deep Desai,Male,44,Hyderabad,6405126228,deep.desai13@gmail.com
+37, Muskan Panchal ,Female,44,Noida,9710150572,muskan.panchal94@gmail.com
+38,Karan Patel,Male,43,Kolkata,9438518641,karan.patel14@gmail.com
+39,Vivek Mehta,Male,,Noida,6602078388,vivek.mehta55@gmail.com
+40,Manish Shah,male,33,Chennai,7903232052,manish.shah71@gmail.com
+41,Amit Singh,Male,52,Ahmedabad,6400560567,amit.singh97@gmail.com
+42,Yash Panchal,Male,49,Pune,6918037633,yash.panchal52@gmail.com
+43,Yash Panchal,Male,18,Mumbai,7139038460,yash.panchal59@gmail.com
+8,Pranav Verma,Male,58,Lucknow,8479708607,pranav.verma25@gmail.com
+12,Pranav Chauhan,Male,,Gurugram,7985392498,pranav.chauhan49@gmail.com
+44,Mansi Chauhan,Female,64,Surat,8842715617,mansi.chauhan92@gmail.com
+45,Riya Mehta,Female,36,Hyderabad,6251183830,riya.mehta75@gmail.com
+46,Jay Patel,Male,21,Vadodara,8047791082,jay.patel65@gmail.com
+77,Diya Gupta,Female,30,Nagpur,8855850145,diya.gupta49@gmail.com
+47,Amit Rathod,Male,23,Gurugram,6294296873,amit.rathod77@gmail.com
+48,Akash Panchal,Male,25,Vadodara,7057486868,akash.panchal75@gmail.com
+49,Kunal Sharma,Male,44,Vadodara,8427631155,kunal.sharma67@gmail.com
+50,Aarti Mehta,Female,60,Kolkata,7025148381,aarti.mehta34@gmail.com
+51,Riya Singh,Female,59,Kochi,7963764597,riya.singh41@gmail.com
+52,Rahul Shah,Male,57,Vadodara,6429416213,rahul.shah10@gmail.com
+53,Ankit Verma,Male,26,Lucknow,9783282817,ankit.verma9@gmail.com
+54,Dhruv Verma,Male,28,Noida,9580907314,dhruv.verma70@gmail.com
+55,Krupa Desai,Female,59,Rajkot,6033599984,krupa.desai86@gmail.com
+56,Neha Trivedi,Female,26,Jaipur,6495762348,neha.trivedi14@gmail.com
+57,Manish Verma,Male,56,Hyderabad,9082120871,manish.verma44@gmail.com
+111,Dhruv Rathod,Male,45,Lucknow,6296166921,dhruv.rathod65@gmail.com
+58,Manish Rathod,Male,49,Jaipur,9888390599,manish.rathod7@gmail.com
+59,Mohit Soni,Male,35, Bengaluru ,6015228622,mohit.soni43@gmail.com
+60,Manish Gupta,Male,,Noida,8369449369,manish.gupta91@gmail.com
+61,Diya Patel,Female,25,CHENNAI,9792913072,diya.patel89@gmail.com
+62,Pranav Patel,Male,41,Vadodara,8373077218,pranav.patel19@gmail.com
+163,Riddhi Trivedi,Female,38,Hyderabad,8995732958,riddhi.trivedi31@gmail.com
+63,Riya Patel,Female,37,Lucknow,9861096073,riya.patel6@gmail.com
+64,Anjali Singh,Female,33,Delhi,7519038154,anjali.singh72@gmail.com
+65,Krupa Chauhan,Female,27,Indore,9713453204,krupa.chauhan21@gmail.com
+66,Mohit Patel,Male,29,Kolkata,9360324392,mohit.patel53@gmail.com
+67,Manish Gupta,Male,62,Delhi,7643004186,manish.gupta5@gmail.com
+68,Nisha Mehta,female,47,Lucknow,7310784794,nisha.mehta30@gmail.com
+69,Rahul Singh,Male,30,Mumbai,7409874348,rahul.singh36@gmail.com
+70,Manish Joshi,Male,59,Rajkot,7716605598,manish.joshi87@gmail.com
+71,Priya Sharma,Female,34,Gurugram,8493613917,priya.sharma34@gmail.com
+72,Karan Yadav,Male,45,Lucknow,9129077209,karan.yadav41@gmail.com
+73,Krupa Rathod,Female,25,Mumbai,9863343401,krupa.rathod74@gmail.com
+74,Manish Patel,Male,63,NAGPUR,6007263971,manish.patel67@gmail.com
+75,Dhruv Panchal,Male,22,Kolkata,8676432103,dhruv.panchal41@gmail.com
+76,Nikhil Rathod,Male,37,Nagpur,7400944900,nikhil.rathod52@gmail.com
+77,Diya Gupta,Female,30,Nagpur,8855850145,diya.gupta49@gmail.com
+78,Kunal Yadav,Male,37,Mumbai,8353372386,kunal.yadav1@gmail.com
+79,Komal Mehta,Female,45,Vadodara,8605591588,komal.mehta84@gmail.com
+80,Riddhi Shah,Female,46,Hyderabad,8195475598,riddhi.shah61@gmail.com
+81,Rohit Verma,Male,50,Kolkata,6401094954,rohit.verma97@gmail.com
+82,Nikhil Mehta,male,,Gandhinagar,6104906255,nikhil.mehta6@gmail.com
+83,Deep Yadav,Male,22,Noida,7780010572,deep.yadav81@gmail.com
+84,Arjun Shah,Male,43,Indore,6633814084,arjun.shah84@gmail.com
+85, Karan Desai ,male,45,Indore,6755427535,karan.desai90@gmail.com
+86,Sneha Rathod,Female,33,Delhi,7960488639,sneha.rathod18@gmail.com
+87,Palak Rathod,female,56,Kolkata,9243774098,palak.rathod57@gmail.com
+88,Diya Shah,Female,28,Pune,7933034905,diya.shah34@gmail.com
+89,Manish Desai,Male,51,Pune,8691864041,manish.desai31@gmail.com
+90,Riddhi Sharma,Female,63,Kochi,7007142260,riddhi.sharma35@gmail.com
+91,Ishita Trivedi,Female,52,Chennai,6594312071,ishita.trivedi20@gmail.com
+92,Arjun Chauhan,Male,27,Hyderabad,6275860817,arjun.chauhan54@gmail.com
+76,Nikhil Rathod,Male,37,Nagpur,7400944900,nikhil.rathod52@gmail.com
+93,Ishita Rathod,Female,47,Nagpur,6267429212,ishita.rathod27@gmail.com
+94,Khushi Trivedi,Female,55,Ahmedabad,9679636056,khushi.trivedi98@gmail.com
+95,Heena Patel,Female,40,Kochi,9236151037,heena.patel50@gmail.com
+96,Diya Chauhan,Female,65,Surat,9435407619,diya.chauhan78@gmail.com
+97,Deep Mehta,Male,35,Nagpur,8085816511,deep.mehta4@gmail.com
+98,Ishita Singh,female,,Mumbai,9110335359,ishita.singh22@gmail.com
+99,Riya Yadav,Female,,Ahmedabad,9895229819,riya.yadav51@gmail.com
+100,Rohit Singh,Male,45,Gandhinagar,9723098211,rohit.singh60@gmail.com
+101,Amit Verma,Male,42,Kolkata,6909074012,amit.verma59@gmail.com
+102,Ishita Desai,female,42,Jaipur,9229857594,ishita.desai54@gmail.com
+103,Pooja Shah,Female,19,Surat,6223705953,pooja.shah45@gmail.com
+104,Rohit Desai,Male,59,Bengaluru,9239406957,rohit.desai4@gmail.com
+114,Krupa Desai,Female,52,Pune,7996617659,krupa.desai56@gmail.com
+105, Vivek Soni ,Male,19,Gandhinagar,7024542722,vivek.soni17@gmail.com
+106,Neha Yadav,Female,,Noida,9004179184,neha.yadav33@gmail.com
+107,Kajal Yadav,Female,56,Delhi,9340590688,kajal.yadav21@gmail.com
+108,Neha Yadav,Female,19,Kochi,8473028098,neha.yadav87@gmail.com
+109,Khushi Chauhan,Female,30,Chennai,8543040948,khushi.chauhan89@gmail.com
+110,Karan Chauhan,Male,37,Delhi,9419769846,karan.chauhan73@gmail.com
+111,Dhruv Rathod,Male,45,Lucknow,6296166921,dhruv.rathod65@gmail.com
+112,Priya Soni,Female,44, Pune ,6453285987,priya.soni56@gmail.com
+113, Riddhi Chauhan ,Female,27,Nagpur,6756502473,riddhi.chauhan94@gmail.com
+114,Krupa Desai,Female,52,Pune,7996617659,krupa.desai56@gmail.com
+115,Ishita Soni,Female,33,Chennai,7197987692,ishita.soni58@gmail.com
+116,Sahil Yadav,Male,57,Mumbai,7444812497,sahil.yadav4@gmail.com
+117, Ishita Gupta ,Female,49,Hyderabad,7523961606,ishita.gupta34@gmail.com
+118,Aarti Trivedi,Female,56,Jaipur,8387104291,aarti.trivedi2@gmail.com
+119,Rohit Mehta,Male,64,Nagpur,8098425880,rohit.mehta72@gmail.com
+38,Karan Patel,Male,43,Kolkata,9438518641,karan.patel14@gmail.com
+120,Deep Singh,Male,63,Pune,7924895021,deep.singh3@gmail.com
+121,Nikhil Mehta,male,43,Indore,7315144891,nikhil.mehta85@gmail.com
+122,Heena Rathod,Female,,Lucknow,7827524957,heena.rathod96@gmail.com
+123,Muskan Chauhan,Female,47,Jaipur,7316935719,muskan.chauhan33@gmail.com
+124,Karan Chauhan,Male,30,Kolkata,6513483708,karan.chauhan96@gmail.com
+125,Vivek Mehta,Male,65,pune,7187556862,vivek.mehta93@gmail.com
+126,Neha Soni,Female,30,Kochi,6977032766,neha.soni47@gmail.com
+127,Nikhil Patel,Male,,Surat,6543669676,nikhil.patel36@gmail.com
+128,Amit Rathod,Male,36,Gandhinagar,8739629302,amit.rathod97@gmail.com
+129, Neha Soni ,Female,18,Vadodara,7221228113,neha.soni61@gmail.com
+130,Riddhi Joshi,Female,29,Bengaluru,7084386400,riddhi.joshi62@gmail.com
+131,Rohit Panchal,Male,49,Chennai,8478286982,rohit.panchal81@gmail.com
+132,Harsh Gupta,Male,54,Kochi,6365849190,harsh.gupta32@gmail.com
+133,Pranav Desai,Male,44,Indore,9331578385,pranav.desai67@gmail.com
+134,Riddhi Trivedi,Female,46,Kochi,9694387705,riddhi.trivedi76@gmail.com
+26, Kunal Joshi ,Male,49, Ahmedabad ,6480468219,kunal.joshi47@gmail.com
+135, Komal Yadav ,Female,57,Bengaluru,8618344818,komal.yadav95@gmail.com
+136,Vivek Singh,Male,31,Jaipur,8836517266,vivek.singh11@gmail.com
+137,Akash Gupta,male,53,Chennai,6672302490,akash.gupta1@gmail.com
+138,Riddhi Chauhan,Female,56,Pune,7250949136,riddhi.chauhan5@gmail.com
+139,Nikhil Chauhan,Male,36,noida,6305714736,nikhil.chauhan88@gmail.com
+140,Manish Desai,Male,58,Vadodara,8839759520,manish.desai26@gmail.com
+141,Neha Rathod,Female,32,Gandhinagar,9901597465,neha.rathod35@gmail.com
+43,Yash Panchal,Male,18,Mumbai,7139038460,yash.panchal59@gmail.com
+142,Rohit Patel,Male,28,Kochi,8555694670,rohit.patel96@gmail.com
+143,Riddhi Sharma,Female,47,Kochi,9005333281,riddhi.sharma52@gmail.com
+144,Palak Rathod,Female,49,Noida,6345495128,palak.rathod77@gmail.com
+145,Mohit Chauhan,Male,38,Jaipur,6111088881,mohit.chauhan12@gmail.com
+146,Aditya Yadav,Male,19,Jaipur,8474961963,aditya.yadav6@gmail.com
+147,Deep Rathod,Male,,Noida,9934502656,deep.rathod36@gmail.com
+148,Aditya Panchal,Male,58,Pune,6391883149,aditya.panchal61@gmail.com
+15,Vivek Trivedi,Male,54,Kolkata,6913224047,vivek.trivedi84@gmail.com
+92,Arjun Chauhan,Male,27,Hyderabad,6275860817,arjun.chauhan54@gmail.com
+149,Mansi Joshi,Female,38,Delhi,9683935600,mansi.joshi21@gmail.com
+150,Mansi Chauhan,Female,49,Kochi,8845774616,mansi.chauhan52@gmail.com
+151,Sahil Sharma,Male,38,Jaipur,7388450337,sahil.sharma15@gmail.com
+152, Palak Soni ,Female,18,Surat,7984173309,palak.soni53@gmail.com
+153,Vivek Rathod,Male,41,Pune,8686110098,vivek.rathod57@gmail.com
+154,Vivek Verma,Male,53,Gandhinagar,9984324182,vivek.verma37@gmail.com
+155,Heena Sharma,Female,19,Indore,9048494026,heena.sharma21@gmail.com
+156,Diya Patel,Female,53,Nagpur,6400330495,diya.patel29@gmail.com
+157,Sahil Sharma,Male,59,Gandhinagar,8140506492,sahil.sharma92@gmail.com
+158,Palak Chauhan,Female,35,Nagpur,9585112032,palak.chauhan62@gmail.com
+159,Nisha Shah,Female,53,gandhinagar,7647489402,nisha.shah25@gmail.com
+160,Rohit Verma,male,44,Kolkata,9383220511,rohit.verma65@gmail.com
+161,Priya Verma,female,64,Kochi,9596931684,priya.verma76@gmail.com
+162,Riya Shah,Female,52,PUNE,7482296058,riya.shah43@gmail.com
+163,Riddhi Trivedi,Female,38,Hyderabad,8995732958,riddhi.trivedi31@gmail.com
+96,Diya Chauhan,Female,65,Surat,9435407619,diya.chauhan78@gmail.com

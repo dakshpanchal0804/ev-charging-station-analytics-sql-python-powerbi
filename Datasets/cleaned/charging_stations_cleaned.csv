@@ -1,0 +1,58 @@
+station_id,station_name,city,state,operator,connector_type,power_kw,charger_count,status
+1,Zeon City Mall,Chennai,Tamil Nadu,Zeon,Type 2,15,2.0,Operational
+2,Statiq Metro Plaza,Gurugram,Haryana,Statiq,Type 2,15,4.0,Operational
+52,Tata Power Industrial Area,Hyderabad,Telangana,Tata Power,CCS,120,4.0,Operational
+3,Ather Grid Satellite,Kochi,Kerala,Ather Grid,Type 2,15,4.0,Operational
+4,Tata Power Metro Hub,Gandhinagar,Gujarat,Tata Power,Bharat DC-001,60,4.0,Operational
+5,Statiq University Road,Kolkata,West Bengal,Statiq,CCS,60,6.0,Operational
+6,Zeon University Road,Jaipur,Rajasthan,Zeon,CCS,120,4.0,Operational
+7,Tata Power Green Avenue,Delhi,Delhi,Tata Power,Type 2,15,6.0,Operational
+8,Statiq Central Square,Ahmedabad,Gujarat,Statiq,CCS,60,5.0,Operational
+9,Zeon Green Avenue,Mumbai,Maharashtra,Zeon,Bharat AC-001,15,5.0,Operational
+10,Tata Power Satellite,Rajkot,Gujarat,Tata Power,Bharat AC-001,15,4.0,Operational
+11,Ather Grid Metro Plaza,Hyderabad,Telangana,Ather Grid,Bharat DC-001,30,6.0,Maintenance
+12,Zeon Bus Terminal,Indore,Madhya Pradesh,Zeon,CCS,60,3.0,Operational
+13,ChargeZone Green Avenue,Kochi,Kerala,ChargeZone,CCS,120,2.0,Operational
+14,Statiq Sector 21,Gurugram,Haryana,Statiq,Type 2,15,2.0,Under Construction
+15,Zeon Phoenix Mall,Bengaluru,Karnataka,Zeon,Bharat DC-001,30,4.0,Operational
+16,Zeon Central Square,Gurugram,Haryana,Zeon,Bharat DC-001,30,2.0,Operational
+17,Statiq Infocity,Chennai,Tamil Nadu,Statiq,Bharat AC-001,30,4.0,Operational
+18,Tata Power Railway Station,Delhi,Delhi,Tata Power,CCS,90,6.0,Under Construction
+19,Tata Power Expressway,Hyderabad,Telangana,Tata Power,Type 2,30,6.0,Maintenance
+20,Tata Power Infocity,Hyderabad,Telangana,Tata Power,CCS,90,4.0,Maintenance
+21,Ather Grid IT Park,Noida,Uttar Pradesh,Ather Grid,Bharat AC-001,30,6.0,Operational
+22,Ather Grid Central Square,Indore,Madhya Pradesh,Ather Grid,Type 2,30,5.0,Maintenance
+23,Jio-bp Pulse Lake View,Mumbai,Maharashtra,Jio-bp Pulse,Bharat DC-001,30,4.0,Operational
+24,Tata Power Metro Plaza,Noida,Uttar Pradesh,Tata Power,CCS,120,6.0,Operational
+43,Statiq Bus Terminal,Bengaluru,Karnataka,Statiq,Bharat DC-001,30,3.0,Operational
+25,ChargeZone Sector 21,Noida,Uttar Pradesh,ChargeZone,Bharat AC-001,30,4.0,Maintenance
+26,Statiq Railway Station,Hyderabad,Telangana,Statiq,Bharat AC-001,15,3.0,Operational
+27,ChargeZone Metro Hub,Delhi,Delhi,ChargeZone,Bharat DC-001,60,6.0,Operational
+28,Zeon Satellite,Delhi,Delhi,Zeon,Bharat DC-001,30,4.0,Maintenance
+29,Jio-bp Pulse Ring Road,Gurugram,Haryana,Jio-bp Pulse,Type 2,30,6.0,Operational
+30,ChargeZone City Mall,Chennai,Tamil Nadu,ChargeZone,Bharat AC-001,15,5.0,Operational
+31,Jio-bp Pulse Science City,Noida,Uttar Pradesh,Jio-bp Pulse,CCS,90,2.0,Operational
+32,Tata Power Tech Park,Hyderabad,Telangana,Tata Power,Type 2,30,3.0,Maintenance
+33,Jio-bp Pulse Central Square,Lucknow,Uttar Pradesh,Jio-bp Pulse,CCS,120,5.0,Operational
+34,Statiq Science City,Kochi,Kerala,Statiq,Type 2,30,5.0,Operational
+35,Ather Grid Bus Terminal,Bengaluru,Karnataka,Ather Grid,Type 2,30,3.0,Operational
+36,Ather Grid Industrial Area,Nagpur,Maharashtra,Ather Grid,CCS,120,5.0,Under Construction
+37,Tata Power City Mall,Ahmedabad,Gujarat,Tata Power,CCS,60,3.0,Operational
+38,Statiq Satellite,Lucknow,Uttar Pradesh,Statiq,Bharat DC-001,60,5.0,Operational
+39,Statiq Industrial Area,Kochi,Kerala,Statiq,Bharat DC-001,60,6.0,Operational
+40,Jio-bp Pulse Business Hub,Indore,Madhya Pradesh,Jio-bp Pulse,Bharat AC-001,30,3.0,Operational
+41,Jio-bp Pulse Infocity,Surat,Gujarat,Jio-bp Pulse,CCS,120,2.0,Operational
+42,Zeon Metro Plaza,Lucknow,Uttar Pradesh,Zeon,Bharat DC-001,30,5.0,Operational
+44,Zeon Industrial Area,Vadodara,Gujarat,Zeon,Bharat DC-001,30,2.0,Operational
+45,Ather Grid Infocity,Indore,Madhya Pradesh,Ather Grid,CCS,60,3.0,Operational
+46,Jio-bp Pulse Knowledge Park,Jaipur,Rajasthan,Jio-bp Pulse,Bharat AC-001,15,4.0,Operational
+47,Zeon Business Hub,Pune,Maharashtra,Zeon,Bharat DC-001,60,5.0,Operational
+48,Tata Power Riverfront,Noida,Uttar Pradesh,Tata Power,Bharat DC-001,30,5.0,Operational
+49,Statiq Metro Hub,Noida,Uttar Pradesh,Statiq,Bharat DC-001,30,4.0,Operational
+50,Ather Grid Riverfront,Lucknow,Uttar Pradesh,Ather Grid,Bharat DC-001,30,4.0,Operational
+51,Zeon Financial District,Pune,Maharashtra,Zeon,Bharat AC-001,30,6.0,Operational
+53,Ather Grid Town Center,Kolkata,West Bengal,Ather Grid,Bharat DC-001,30,4.0,Maintenance
+54,Zeon City Center,Indore,Madhya Pradesh,Zeon,CCS,120,4.0,Operational
+55,Zeon Railway Station,Kochi,Kerala,Zeon,Bharat AC-001,15,4.0,Operational
+56,Zeon Lake View,Indore,Madhya Pradesh,Zeon,Bharat DC-001,30,4.0,Operational
+57,Tata Power Lake View,Mumbai,Maharashtra,Tata Power,Bharat AC-001,30,4.0,Operational
